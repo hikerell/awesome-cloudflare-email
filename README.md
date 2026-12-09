@@ -72,6 +72,7 @@ Mailboxes that an agent reads and answers over an API or MCP.
 - [MailClaw](https://github.com/missuo/mailclaw) - Catch-all inbox with a token-protected API, full-text search and an agent skill.
 - [smails](https://github.com/pexni/smails) - Disposable inboxes for agents on Durable Objects, with a CLI and MCP. `MIT`
 - [ni-mail](https://github.com/mskatoni/ni-mail) - Minimal Worker that receives mail for your domain and exposes it over an HTTP API. `Apache-2.0`
+- [edgepost](https://github.com/gyq901545-rgb/edgepost) - Self-hosted mail domain on Workers with catch-all inbox storage in D1, automatic OTP verification-code extraction, an HMAC-authenticated webmail and a remote MCP server for agents. `MIT`
 
 ## Help desk and shared inbox
 
