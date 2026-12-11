@@ -46,6 +46,7 @@ A browser inbox for the addresses on your domains.
 - [heyflare](https://github.com/doable-team/heyflare) - HEY-style client (Screener, Imbox, Feed) for custom domains plus Gmail and IMAP accounts. `MIT`
 - [cloudflare-mail-server](https://github.com/chawuciren/cloudflare-mail-server) - Multi-user business email: Email Routing in, Resend out, on a Node.js and SQLite server rather than Workers.
 - 💰 [MarkRelay](https://markrelay.com) - Team webmail, a scoped HTTP API, signed webhooks, broadcasts and agent mailboxes, installed into your own Cloudflare account. Commercial, closed source.
+- [flaremail](https://github.com/sakibhasandev/flaremail) - Multi-domain email in your own account, with a web inbox, IMAP, POP3 and SMTP for mail apps through a small proxy, and an HTTP API with webhooks. `MIT`
 
 ## Sending APIs
 
