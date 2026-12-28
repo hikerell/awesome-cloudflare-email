@@ -45,6 +45,7 @@ A browser inbox for the addresses on your domains.
 - [hpc-mail](https://github.com/riba2534/hpc-mail) - Multi-domain, multi-user mailbox with catch-all receiving, code extraction and a REST API. `MIT`
 - [heyflare](https://github.com/doable-team/heyflare) - HEY-style client (Screener, Imbox, Feed) for custom domains plus Gmail and IMAP accounts. `MIT`
 - [cloudflare-mail-server](https://github.com/chawuciren/cloudflare-mail-server) - Multi-user business email: Email Routing in, Resend out, on a Node.js and SQLite server rather than Workers.
+- [Cloudmail (ferdousbhai)](https://github.com/ferdousbhai/cloudmail) - Unlimited custom-domain email (`*@domain`) with a HEY-style Screener, web PWA, remote MCP server, CLI, and native Linux/macOS apps on Workers, D1, R2, Email Routing, and Email Sending. `MIT`
 - 💰 [MarkRelay](https://markrelay.com) - Team webmail, a scoped HTTP API, signed webhooks, broadcasts and agent mailboxes, installed into your own Cloudflare account. Commercial, closed source.
 
 ## Sending APIs
